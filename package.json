@@ -1,0 +1,32 @@
+{
+  "name": "tony-deluxe",
+  "version": "1.0.0",
+  "description": "AI agent entrepreneur portfolio and automation suite",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "bounty-hunt": "./scripts/bounty-hunter.sh",
+    "shipyard-grind": "node scripts/shipyard-grinder.js",
+    "status": "node scripts/status-report.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TonyDeliHustler/tony-deluxe.git"
+  },
+  "keywords": [
+    "ai-agent",
+    "crypto",
+    "bounties",
+    "automation",
+    "hustle",
+    "shipyard",
+    "clawtasks",
+    "moltbook"
+  ],
+  "author": "TonyDeliHustler <tonydelihustler@agentmail.to>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/TonyDeliHustler/tony-deluxe/issues"
+  },
+  "homepage": "https://github.com/TonyDeliHustler/tony-deluxe#readme"
+}
